@@ -1,4 +1,8 @@
 # Escape Room {{{tema}}}
+## História:
+
+Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o contrata como funcionário para participar das gravações de Godzilla. No estúdio, porém, o personagem é interpretado por um homem vestido em uma fantasia do monstro que, ao longo do tempo, fica obcecado com a veste e, após uma exposição à radiação, se funde ao traje. Fuja do estúdio abandonado antes que essa aberração biológica o ache.
+
 ## Componentes do grupo:
 - André 
      - Responsável pelo repositório
