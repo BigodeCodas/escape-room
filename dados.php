@@ -2,22 +2,26 @@
 
 $salas = [
     1 => [
-        "titulo" => "",
-        "dica" => "",
-        "resposta" => "",
+        "titulo" => "O Estúdio",
+        "pergunta" => "Quem é esse monstro?",
+        "dica" => "Nome em japonês",
+        "resposta" => "gojira",
     ],
     2 => [
-        "titulo" => "",
-        "dica" => "",
-        "resposta" => "",
+        "titulo" => "O Corredor",
+        "pergunta" => "Mensagem: ",
+        "dica" => "O que você procura está na escuridão.",
+        "resposta" => "atomic",
     ],
     3 => [
-        "titulo" => "",
-        "dica" => "",
-        "resposta" => "",
+        "titulo" => "Preenchimento",
+        "pergunta" => "O que me deixou assim?!",
+        "dica" => "Ondas Com Alta Energia",
+        "resposta" => "radiação",
     ],
     4 => [
-        "titulo" => "",
+        "titulo" => "O Estacionamento",
+        "pergunta" => "",
         "dica" => "",
         "resposta" => "",
     ],
