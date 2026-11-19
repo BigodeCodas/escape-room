@@ -17,9 +17,9 @@ $salas = [
     ],
     3 => [
         "titulo" => "Preenchimento",
-        "pergunta" => "O que me deixou assim?!",
-        "dica" => "Ondas Com Alta Energia",
-        "resposta" => "radiação",
+        "pergunta" => "Estou UHJlc28K",
+        "dica" => "Toho Studios, Central Base (1964)",
+        "resposta" => "preso",
     ],
     4 => [
         "titulo" => "O Estacionamento",
