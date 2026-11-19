@@ -1,4 +1,4 @@
-<?php require 'dados.php'; ?>
+<?php $dados = json_decode(file_get_contents('dados.php'), true) ?>
 
 <!DOCTYPE html>
 <html lang="pt-br">
@@ -19,8 +19,7 @@
     <form>
         <label for="ans">Resposta</label>
         <input name="ans" id="ans" type="text">
-        <p>Precisa de uma ajuda?</p>
-        <button type="button" id="dica">Clique aqui para ganhar uma dica</button>
+        <p id="dica">Dica: <?php echo $dados[3]['dica']; ?></p>
     </form>
 
 <?php include 'includes/rodape.php';?>
