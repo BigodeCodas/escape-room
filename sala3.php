@@ -1,4 +1,4 @@
-<?php $dados = json_decode(file_get_contents('dados.php'), true) ?>
+<?php $dados = json_decode(file_get_contents('http://localhost:8080/Andre/escape-room/dados.php'), true) ?>
 
 <!DOCTYPE html>
 <html lang="pt-br">
