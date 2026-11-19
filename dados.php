@@ -3,7 +3,7 @@
 $salas = [
     1 => [
         "titulo" => "O Estúdio",
-        "pergunta" => "Quem é esse monstro?",
+        "pergunta" => "この怪物は一体誰だ?",
         "dica" => "Nome em japonês",
         "resposta" => "gojira",
     ],
@@ -16,13 +16,13 @@ $salas = [
     3 => [
         "titulo" => "Preenchimento",
         "pergunta" => "Estou UHJlc28K",
-        "dica" => "Toho Studios, Central Base (1964)",
+        "dica" => "Toho Studios, Central [Base 19_64_]",
         "resposta" => "preso",
     ],
     4 => [
         "titulo" => "O Estacionamento",
-        "pergunta" => "",
-        "dica" => "",
-        "resposta" => "",
+        "pergunta" => "Liberdade...?",
+        "dica" => "Eu tinha -uma- familia, agora não tenho -nada-, sem emprego, sem dinheiro, -nada-, Gojira é o -unico- que me conforta.",
+        "resposta" => [true, false, false, true],
     ],
 ];
