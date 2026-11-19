@@ -4,14 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="/escape-room/css/estilo.css">
-    <script src="/escape-room/includes/base.js" defer></script>
+    <script src="/escape-room/js/base.js" defer></script>
 </head>
 <body>
     <!--Kauã-->
     <div  id="barraItens">
         <span id="vidas">♥♥♥</span>
         <div id=timers>
-            <progress id="timerBarra"></progress>
+            <progress id="timerBarra" max="1500" value="1500"></progress>
             <span id="timer">25:00</span>
         </div>
     <div>
