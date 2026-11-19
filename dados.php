@@ -1,5 +1,7 @@
 <?php
 
+header('Content-Type: application/json');
+
 $salas = [
     1 => [
         "titulo" => "O Estúdio",
@@ -26,3 +28,5 @@ $salas = [
         "resposta" => "",
     ],
 ];
+
+echo json_encode($salas);
