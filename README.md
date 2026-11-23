@@ -12,10 +12,10 @@ Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o cont
     - Responsável pelo desenvolvimento da sala 2
 - Kauã
     - Diretor de arte do projeto
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 4
 - Willian
     - Responsável pelos testes e feedback dos erros
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 1
 
 ## Tipos de sala:
 #### Tipo 1:
@@ -31,18 +31,19 @@ A resposta está em uma codificação esquecida.
 Descrição aqui
 
 ## Tópicos de pesquisa:
-#### {{{Tópico 1}}}
+#### Codificação em base 64
 1. O que faz?
 
-    Descrição aqui
+    É um tipo de codificação levemente desconhecido, onde as únicas alterações são agrupar, preencher e devolver os bytes traduzidos com base na tabela base64.
 
 2. Arquivo utilizado
 
-    [Nome do arquivo aqui](caminho-do-arquivo-aqui) 
+    [dados.php](http://localhost:8080/escape-room/dados.php) 
 
 3. Onde foi aprendido?
 
-    [Nome do site aqui](caminho-do-site-aqui)
+    [DEV Community](https://dev.to/wrongbyte/como-funciona-a-codificacao-em-base64-2njd)
+    [Base64 Encode](https://www.base64encode.org/pt/)
 
 #### {{{Tópico 2}}}
 1. O que faz?
