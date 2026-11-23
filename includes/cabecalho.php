@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="/escape-room/css/estilo.css">
+    <link rel="stylesheet" href="//localhost:8080/escape-room/css/estilo.css">
     <script src="//localhost:8080/escape-room/js/base.js" defer></script>
 </head>
 <body>

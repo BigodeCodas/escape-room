@@ -1,14 +1,4 @@
-<?php $dados = json_decode(file_get_contents('http://localhost:8080/Andre/escape-room/dados.php'), true) ?>
-
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title><?php echo $salas[3]['titulo']; ?></title>
-    <link rel="stylesheet" href="css/estilo.css">
-</head>
-<body>
+<?php $dados = json_decode(file_get_contents('http://localhost:8080/algoritmos/escape-room/dados.php'), true) ?>
 
 <?php include 'includes/cabecalho.php';?>
 
@@ -23,6 +13,3 @@
     </form>
 
 <?php include 'includes/rodape.php';?>
-
-</body>
-</html>
