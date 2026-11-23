@@ -3,11 +3,12 @@
 <?php include 'includes/cabecalho.php';?>
 
     <section id="quest">
-        <p class="pergunta"><?php echo $dados[3]['pergunta']; ?></p>
+        <img src="http://localhost:8080/escape-room/img/preso-dentro-do-traje.png" alt="Preso dentro do traje" id="traje">
+        <p class="pergunta" id="pergunta3"><?php echo $dados[3]['pergunta']; ?></p>
     </section>
 
     <form id="form3">
-        <label for="ans">Resposta</label>
+        <label for="ans" id="label3">Resposta</label>
         <input name="ans" id="ans" type="text">
         <p id="dica">Dica: <?php echo $dados[3]['dica']; ?></p>
     </form>

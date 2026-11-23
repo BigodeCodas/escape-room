@@ -11,6 +11,7 @@ const verificarResposta = (dados) => {
         vidas2.innerText = temp
         verificarVidas()
         input.value = criarMensagemErro()
+        input.focus()
     }
 }
 

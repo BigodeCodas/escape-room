@@ -12,10 +12,10 @@ Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o cont
     - Responsável pelo desenvolvimento da sala 2
 - Kauã
     - Diretor de arte do projeto
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 4
 - Willian
     - Responsável pelos testes e feedback dos erros
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 1
 
 ## Tipos de sala:
 #### Tipo 1:
