@@ -1,4 +1,4 @@
-# Escape Room {{{tema}}}
+# Escape from the man in the suit
 ## História:
 
 Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o contrata como funcionário para participar das gravações de Godzilla. No estúdio, porém, o personagem é interpretado por um homem vestido em uma fantasia do monstro que, ao longo do tempo, fica obcecado com a veste e, após uma exposição à radiação, se funde ao traje. Fuja do estúdio abandonado antes que essa aberração biológica o ache.
@@ -6,10 +6,10 @@ Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o cont
 ## Componentes do grupo:
 - André 
      - Responsável pelo repositório
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 3
 - Guilherme Borges
     - Roteirista da história
-    - Responsável pelo desenvolvimento da sala {{{num}}}
+    - Responsável pelo desenvolvimento da sala 2
 - Kauã
     - Diretor de arte do projeto
     - Responsável pelo desenvolvimento da sala {{{num}}}
