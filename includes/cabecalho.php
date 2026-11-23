@@ -9,11 +9,11 @@
 </head>
 <body>
     <!--Kauã-->
-    <div  id="barraItens">
+    <header>
         <span id="vidas">♥♥♥</span>
         <div id="itens"></div>
         <div id=timers>
             <progress id="timerBarra" max="1500" value="1500"></progress>
             <span id="timer">25:00</span>
         </div>
-    </div>
+    </header>
