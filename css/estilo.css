@@ -13,6 +13,10 @@ body{
     accent-color:white;
 }
 
+.acabdandoTempo{
+    accent-color: red !important;
+}
+
 #caminho{
     width:1000px;
     z-index: -1;
@@ -61,10 +65,26 @@ img{
     left:10px;
     padding: 0 14px;
     background-color:gray;
-    border:solid 3px white;
+    border:solid 2px white;
     border-radius:50%;
 }
 
 .ativo{
     background-color:white;
+}
+
+main{
+    display: none;
+    flex-direction:column;
+    justify-content: center;
+    align-items:center;
+    position:fixed;
+    inset: 0;
+    text-align:center;
+}
+
+#fim-tempo{
+    color:red;
+    font-size:136pt;
+    opacity:0.2;
 }

@@ -13,4 +13,9 @@
         <p id="dica">Dica: <?php echo $dados[3]['dica']; ?></p>
     </form>
 
-<?php include 'includes/rodape.php';?>
+<?php
+$circulosPreenchidos = [true, true, false];
+$valorTragetoria = 715;
+
+include 'includes/rodape.php';
+?>

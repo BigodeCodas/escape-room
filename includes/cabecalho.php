@@ -17,3 +17,6 @@
             <span id="timer">25:00</span>
         </div>
     </header>
+    <main>
+        <h1 id="fim-tempo"></h1>
+    </main>

@@ -11,4 +11,9 @@ $dados = json_decode(file_get_contents('http://localhost:8080/escape-room/dados.
         <input type="text" name="ans" id="ans">
         <p id="dica"><?php echo $dados[2]['dica']?></p>
     </form>
-<?php include 'includes/rodape.php'?>
+<?php 
+$circulosPreenchidos = [true, false, false];
+$valorTragetoria = 420;
+
+include 'includes/rodape.php'
+?>

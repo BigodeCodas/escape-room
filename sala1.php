@@ -14,6 +14,10 @@
     <p id="dica">Dica: <?php echo $dados[1]['dica']; ?></p>
 </form>
 
+
 <?php 
+    $circulosPreenchidos = [false, false, false];
+    $valorTragetoria = 150;
+
     include 'includes/rodape.php';
 ?>
