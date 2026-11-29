@@ -1,8 +1,10 @@
 <?php
 $dados = json_decode(file_get_contents('http://localhost:8080/escape-room/dados.php'), true);
-?>
 
-<?php include 'includes/cabecalho.php'?>
+$vidas = '♥♥♥';
+$sala = 2;
+
+include 'includes/cabecalho.php'?>
     <section id="quest">
         <p class="pergunta"><?php echo $dados[2]['pergunta'] ?></p>
     </section>

@@ -1,6 +1,9 @@
-<?php $dados = json_decode(file_get_contents('http://localhost:8080/escape-room/dados.php'), true) ?>
+<?php $dados = json_decode(file_get_contents('http://localhost:8080/escape-room/dados.php'), true) ;
 
-<?php include 'includes/cabecalho.php';?>
+$vidas = '♥♥♥';
+$sala = 3;
+
+include 'includes/cabecalho.php';?>
 
     <section id="quest">
         <img src="http://localhost:8080/escape-room/img/preso-dentro-do-traje.png" alt="Preso dentro do traje" id="traje">

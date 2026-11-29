@@ -1,3 +1,4 @@
+    </main>
     <footer>
         <div id="marcos">
             <span class="circulo ativo"></span>
