@@ -2,7 +2,8 @@
 
 header('Content-Type: application/json');
 
-$salas = [
+$salas =  
+[
     1 => [
         "titulo" => "O Estúdio",
         "pergunta" => "この怪物は一体誰だ?",
