@@ -229,3 +229,7 @@ main{
         transform: translateY(80px);
     }
 }
+/*Cor das letras de input*/
+#ans{
+    color: black;
+}
