@@ -23,12 +23,7 @@ function transformarTempo() {
     }
 }
 
-function perder() {
-
-}
-
 let controladorTempo = setInterval(transformarTempo, 1000)
-let fimJogo = setTimeout(perder, 300)
 
 circulos.forEach(circulo => {
     circulo.style.left = `${espacamentoBola + espacamentoBola * 250}px`
