@@ -10,6 +10,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Henny+Penny&display=swap" rel="stylesheet">
     <script src="//localhost:8080/escape-room/js/base.js" defer></script>
+    <script src="//localhost:8080/escape-room/js/sala2.js" defer></script>
     <script src="//localhost:8080/escape-room/js/sala3.js" defer></script>
 </head>
 <body>
