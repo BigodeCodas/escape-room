@@ -3,13 +3,11 @@ if (window.location.href === 'http://localhost:8080/escape-room/sala2.php') {
     const form = document.querySelector('#form2');
 
     function verificaResposta(dados) {
-        if (dados['2']['resposta'] === resposta.value) {
-            window.location.replace('escape-room/sala3.php');
+        if (dados['2'].resposta === resposta.value.toLowerCase().trim()) {
+            window.location = 'http://localhost:8080/escape-room/sala3.php';
         } else {
-            const temporaria = vidasUser.innerText.slice(0, -1);
-            vidasUser.innerText = temporaria;
-            verificaVida();
-            alert('Resposta Errada!');
+            //alert('Resposta Errada!');
+            window.location.replace('http://localhost:8080/escape-room/');
         }
     }
 
@@ -19,11 +17,11 @@ if (window.location.href === 'http://localhost:8080/escape-room/sala2.php') {
     }
 
     async function executarDocumento() {
-        const dados = await fetchData();
+        const data = await fetchData();
         form.addEventListener('submit', e => {
             e.preventDefault();
 
-            verificaResposta(dados);
+            verificaResposta(data);
         })
     }
 

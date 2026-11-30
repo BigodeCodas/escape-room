@@ -8,7 +8,7 @@ include 'includes/cabecalho.php'?>
     <section id="quest">
         <p class="pergunta"><?php echo $dados[2]['pergunta'] ?></p>
     </section>
-    <form>
+    <form id="form2">
         <label for="ans">Resposta</label>
         <input type="text" name="ans" id="ans">
         <p id="dica"><?php echo $dados[2]['dica']?></p>
