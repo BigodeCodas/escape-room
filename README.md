@@ -28,7 +28,7 @@ Resposta simples em um form, porém é necessário modificar o brilho da imagem.
 Resposta simples em um form, porém é necessária a decodificação de um fragmento de texto em base 64.
 
 #### Tipo 4:
-Combinação correta de uma sequência, sendo true ou false os dois únicos valores possíveis.
+Resposta simples em um form. Não tem puzzle, faltou tempo
 
 ## Tópicos de pesquisa:
 #### Codificação em base 64
