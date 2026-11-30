@@ -42,7 +42,7 @@ Combinação correta de uma sequência, sendo true ou false os dois únicos valo
 
 3. Onde foi aprendido?
 
-    [DEV Community](https://dev.to/wrongbyte/como-funciona-a-codificacao-em-base64-2njd)
+    [DEV Community](https://dev.to/wrongbyte/como-funciona-a-codificacao-em-base64-2njd)\
     [Base64 Encode](https://www.base64encode.org/pt/)
 
 #### Set Interval
