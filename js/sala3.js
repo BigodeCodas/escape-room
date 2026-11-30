@@ -10,7 +10,7 @@ if (window.location.href === 'http://localhost:8080/escape-room/sala3.php') {
             window.location.replace("http://localhost:8080/escape-room/sala4.php")
         } else {
             input.value = "Resposta errada!"
-            window.location.replace('http://localhost:8080/escape-room');
+            window.location.replace('http://localhost:8080/escape-room/sala1.php');
         }
     }
 

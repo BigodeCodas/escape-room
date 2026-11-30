@@ -1,235 +1,265 @@
-*{
-    padding:0;
-    margin:0;
+* {
+    padding: 0;
+    margin: 0;
     box-sizing: border-box;
-    color:white;
+    color: white;
 }
 
-body{
-    display:flex;
-    flex-direction:column;
-    justify-content:center;
-    width:100vw;
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 100vw;
     height: 100dvh;
     background-color: black;
     overflow: hidden;
 }
 
-#timerBarra, #caminho{
-    accent-color:white;
+#timerBarra,
+#caminho {
+    accent-color: white;
 }
 
-.acabdandoTempo{
+.acabdandoTempo {
     accent-color: red !important;
 }
 
-#caminho{
-    width:1000px;
+#caminho {
+    width: 1000px;
     z-index: -1;
 }
 
-header{
-    position:absolute;
-    top:0px;
-    display:flex;
-    justify-content:space-around;
-    align-items:center;
-    width:100%;
-    height:50px;
-    background-color:black;
-    color:white;
+header {
+    position: absolute;
+    top: 0px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 100%;
+    height: 50px;
+    background-color: black;
+    color: white;
     border: solid 5px white;
-    font-size:24pt;
+    font-size: 24pt;
 }
 
-footer{
-    position:absolute;
-    bottom:0px;
-    display:flex;
+footer {
+    position: absolute;
+    bottom: 0px;
+    display: flex;
     justify-content: center;
-    align-items:center;
-    width:100%;
-    border:solid 5px white;
-    color:white;
-    font-size:24pt;
+    align-items: center;
+    width: 100%;
+    border: solid 5px white;
+    color: white;
+    font-size: 24pt;
 }
 
-#tragetoria{
-    display:flex;
+#tragetoria {
+    display: flex;
     justify-content: space-between;
     align-items: center;
-    color:white;
+    color: white;
 }
 
-.circulo{
-    position:relative;
-    left:10px;
+.circulo {
+    position: relative;
+    left: 10px;
     padding: 0 14px;
-    background-color:gray;
-    border:solid 2px white;
-    border-radius:50%;
+    background-color: gray;
+    border: solid 2px white;
+    border-radius: 50%;
 }
 
-.ativo{
-    background-color:white;
+.ativo {
+    background-color: white;
 }
 
-main{
-    width:95vw;
+main {
+    width: 95vw;
     height: 84%;
-    margin:50px 0 47px 0;
-    align-self:center;
+    margin: 50px 0 47px 0;
+    align-self: center;
 }
 
-#timer-fim-tempo{
+#timer-fim-tempo {
     display: none;
-    flex-direction:column;
+    flex-direction: column;
     justify-content: center;
-    align-items:center;
-    position:fixed;
+    align-items: center;
+    position: fixed;
     inset: 0;
-    text-align:center;
+    text-align: center;
 }
 
-#fim-tempo{
-    color:red;
-    font-size:136pt;
-    opacity:0.2;
+#fim-tempo {
+    color: red;
+    font-size: 136pt;
+    opacity: 0.2;
 }
 
 .henny-penny-regular {
-  font-family: "Henny Penny", system-ui;
-  font-weight: 400;
-  font-style: normal;
+    font-family: "Henny Penny", system-ui;
+    font-weight: 400;
+    font-style: normal;
 }
 
-#fundo-sala4{
-    width:100%;
-    height:100%;
+#fundo-sala4 {
+    width: 100%;
+    height: 100%;
     object-fit: contain;
 }
 
-#totem-estacionamento{
-    display:none;
-    position:absolute;
-    bottom:50px;
-    left:200px;
+#totem-estacionamento {
+    display: none;
+    position: absolute;
+    bottom: 50px;
+    left: 200px;
     object-fit: contain;
-    height:500px;
-    opacity:0;
-    transform:translateX(-60px);
+    height: 500px;
+    opacity: 0;
+    transform: translateX(-60px);
 }
 
-#totem-estacionamento.animacao{
-    display:block;
+#totem-estacionamento.animacao {
+    display: block;
     animation: entrarDireita 2s ease forwards;
 }
 
-@keyframes entrarDireita{
-    from{
-        opacity:0;
+@keyframes entrarDireita {
+    from {
+        opacity: 0;
         transform: translateX(-200px);
-    } to {
-        opacity:1;
-        transform:translateX(0px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0px);
     }
 }
 
-#fala{
-    display:none;
-    position:absolute;
-    top:100px;
-    left:450px;
-    width:400px;
-    height:300px;
-    background-color:white;
+#fala {
+    display: none;
+    position: absolute;
+    top: 100px;
+    left: 450px;
+    width: 400px;
+    height: 300px;
+    background-color: white;
     opacity: 0;
     transform: scaleX(0);
     transform-origin: left;
     animation: aparecendo 4s ease forwards;
     flex-direction: column;
     align-items: center;
-    gap:10px;
+    gap: 10px;
     z-index: 2;
 }
 
-#fala.entrada-texto{
-    display:flex;
+#fala.entrada-texto {
+    display: flex;
     animation: caixa-aparecendo 0.45s ease forwards;
 }
 
-#fala::before{
+#fala::before {
     content: "";
-    position:absolute;
-    top:20px;
+    position: absolute;
+    top: 20px;
     left: -24px;
-    width:0;
-    height:0;
+    width: 0;
+    height: 0;
     border-top: 20px solid transparent;
     border-bottom: 20px solid transparent;
     border-right: 24px solid white;
 }
 
-#fala > h2{
-    color:black;
-    margin:10px;
-    line-height:1.5;
+#fala>h2 {
+    color: black;
+    margin: 10px;
+    line-height: 1.5;
 }
 
-#fala > button{
-    width:100px;
-    height:30px;
-    color:black;
+#fala>button {
+    width: 100px;
+    height: 30px;
+    color: black;
 }
 
 @keyframes caixa-aparecendo {
     from {
-        opacity:0;
+        opacity: 0;
         transform: scaleX(0);
-    } to {
-        opacity:1;
+    }
+
+    to {
+        opacity: 1;
         transform: scaleX(1);
     }
 }
 
-#chamar-totem{
-    position:absolute;
-    top:310px;
-    right:185px;
-    width:300px;
-    height:125px;
-    z-index:10;
+#chamar-totem {
+    position: absolute;
+    top: 310px;
+    right: 185px;
+    width: 300px;
+    height: 125px;
+    z-index: 10;
     background-color: transparent;
-    border:none;
+    border: none;
 }
 
-#cartao-identificacao{
-    display:none;
-    position:absolute;
-    bottom:0px;
-    right:0;
+#cartao-identificacao {
+    display: none;
+    position: absolute;
+    bottom: 0px;
+    right: 0;
     z-index: 1;
-    opacity:0;
+    opacity: 0;
     transform: translateY(200px);
     object-fit: contain;
     height: 600px;
 }
 
-#cartao-identificacao.surgir-cartao{
-    display:block;
+#cartao-identificacao.surgir-cartao {
+    display: block;
     animation: surgir-cartao 2s ease forwards;
 }
 
 @keyframes surgir-cartao {
-    from{
-        opacity:0;
-        transform:translateY(200px);
-    } to {
-        opacity:1;
+    from {
+        opacity: 0;
+        transform: translateY(200px);
+    }
+
+    to {
+        opacity: 1;
         transform: translateY(80px);
     }
 }
+
 /*Cor das letras de input*/
-#ans{
+#ans {
     color: black;
+}
+
+#quest {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+#quest * {
+    font-size: 2rem;
+}
+
+#quest img {
+    width: 450px;
+}
+
+#form3 {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
 }
