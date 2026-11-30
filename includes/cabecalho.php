@@ -12,16 +12,13 @@
     <script src="//localhost:8080/escape-room/js/base.js" defer></script>
     <script src="//localhost:8080/escape-room/js/sala2.js" defer></script>
     <script src="//localhost:8080/escape-room/js/sala3.js" defer></script>
+    <script src="//localhost:8080/escape-room/js/sala4.js" defer></script>
 </head>
 <body>
     <!--Kauã-->
     <header>
-        <span id="vidas"><?php echo $vidas;?></span>
         <span id="nomeFase"><?php echo $dados[$sala]['titulo']?></span>
-        <div id=timers>
-            <progress id="timerBarra" max="300" value="300"></progress>
-            <span id="timer">5:00</span>
-        </div>
+        <progress id="timerBarra" max="300" value="300"></progress>
     </header>
     <main>
         <div id="timer-fim-tempo">

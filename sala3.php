@@ -1,6 +1,5 @@
 <?php $dados = json_decode(file_get_contents('http://localhost:8080/escape-room/dados.php'), true) ;
 
-$vidas = '♥♥♥';
 $sala = 3;
 
 include 'includes/cabecalho.php';?>
