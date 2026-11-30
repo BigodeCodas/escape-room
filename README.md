@@ -19,16 +19,16 @@ Nos anos 50, após o término da Segunda Guerra Mundial, a gravadora Toho o cont
 
 ## Tipos de sala:
 #### Tipo 1:
-Descrição aqui
+Resposta simples em um form, porém é necessária tradução em japonês para obter a pergunta e a resposta.
 
 #### Tipo 2:
-Descrição aqui
+Resposta simples em um form, porém é necessário modificar o brilho da imagem.
 
 #### Tipo 3:
-A resposta está em uma codificação esquecida.
+Resposta simples em um form, porém é necessária a decodificação de um fragmento de texto em base 64.
 
 #### Tipo 4:
-Descrição aqui
+Combinação correta de uma sequência, sendo true ou false os dois únicos valores possíveis.
 
 ## Tópicos de pesquisa:
 #### Codificação em base 64
@@ -45,31 +45,31 @@ Descrição aqui
     [DEV Community](https://dev.to/wrongbyte/como-funciona-a-codificacao-em-base64-2njd)
     [Base64 Encode](https://www.base64encode.org/pt/)
 
-#### {{{Tópico 2}}}
+#### Set Interval
 1. O que faz?
 
-    Descrição aqui
+    Executa uma função ou pedaço de código a cada intervalo definido, parando somente se o ID for armazenado e colocado no ClearInterval()
 
 2. Arquivo utilizado
 
-    [Nome do arquivo aqui](caminho-do-arquivo-aqui) 
+    [base.js](http://localhost:8080/escape-room/base.js) 
 
 3. Onde foi aprendido?
 
-    [Nome do site aqui](caminho-do-site-aqui)
+    [W3Schools](https://www.w3schools.com/jsref/met_win_setinterval.asp)
 
-#### {{{Tópico 3}}}
+#### Trim()
 1. O que faz?
 
-    Descrição aqui
+    Deleta todos os espaços em branco de uma string. Útil para aceitar várias variações de uma resposta em uma validação de input.
 
 2. Arquivo utilizado
 
-    [Nome do arquivo aqui](caminho-do-arquivo-aqui) 
+    [sala3.js](http://localhost:8080/escape-room/sala3.js) 
 
 3. Onde foi aprendido?
 
-    [Nome do site aqui](caminho-do-site-aqui)
+    [W3Schools](https://www.w3schools.com/jsref/jsref_trim_string.asp)
 
 ## Estrutura do projeto
 ```
