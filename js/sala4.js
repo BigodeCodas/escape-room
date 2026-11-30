@@ -48,29 +48,34 @@ if (window.location.href === 'http://localhost:8080/escape-room/sala4.php') {
                     textoFala.innerText = 'Ah, perdão pelo erro aí.'
                     fala.removeChild(buttonTrue);
                     fala.removeChild(buttonFalse);
-                    textoFala.innerText = 'Porra, o Mandakaio deve ter apagado suas informações, poque toda semana?'
+                    textoFala.innerText = 'Porra, o Mandakaio deve ter apagado suas informações, por que toda semana?'
                     const buttonConfirmar2 = document.createElement('button');
+                    buttonConfirmar2.innerText = 'Confirmar';
                     buttonConfirmar2.type = 'button';
                     buttonConfirmar2.addEventListener('click', () => {
                         textoFala.innerText = 'Vou precisar do id e data de nascimento e de contratação.'
                         const inputId = document.createElement('input');
                         const inputNascimento = document.createElement('input');
-                        inputNascimento.type = 'data';
+                        inputNascimento.type = 'date';
                         const inputContratacao = document.createElement('input');
-                        inputContratacao.type = 'data'
+                        inputContratacao.type = 'date'
                         const buttonConfirmar3 = document.createElement('button');
                         buttonConfirmar3.type = 'button';
+                        buttonConfirmar3.innerText = 'Confirmar'
                         buttonConfirmar3.addEventListener('click', () => {
-                            if (inputId !== '165485928' || inputNascimento !== '08/06/1924' || inputContratacao !== '20/07/54'){
+                            if (inputId.value !== '165485928' || inputNascimento.value !== '1924-06-08' || inputContratacao.value !== '1954-07-20'){
                                 textoFala.innerText = 'Cara, nada no servidor, tem algo errado.'
+                                console.log(inputId.value)
+                                console.log(inputNascimento.value)
+                                console.log(inputContratacao.value)
                             } else {
                                 textoFala.innerText = 'Achei, já tô abrindo o portão.'
                             }
-                            fala.remove(buttonConfirmar2);
-                            fala.append(inputId, inputNascimento, inputContratacao);
                         })
-                        fala.appendChild(buttonConfirmar2);
-                        })
+                        fala.removeChild(buttonConfirmar2);
+                        fala.append(inputId, inputNascimento, inputContratacao, buttonConfirmar3);
+                    })
+                    fala.append(buttonConfirmar2);
                 })
                 fala.removeChild(buttonConfirmar);
                 fala.append(buttonTrue, buttonFalse);
