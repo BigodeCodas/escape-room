@@ -12,7 +12,7 @@ $salas =
     ],
     2 => [
         "titulo" => "O Corredor",
-        "pergunta" => "Mensagem: ",
+        "pergunta" => "O QUE ME DEIXOU ASSIM?",
         "dica" => "O que você procura está na escuridão.",
         "resposta" => "atomic",
     ],
