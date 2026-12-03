@@ -152,9 +152,10 @@ main{
     transform: scaleX(0);
     transform-origin: left;
     animation: aparecendo 4s ease forwards;
+    color: black;
     flex-direction: column;
     align-items: center;
-    gap:10px;
+    gap:30px;
     z-index: 2;
 }
 
@@ -237,4 +238,23 @@ main{
 /*Cor das letras de input*/
 #ans{
     color: black;
+}
+
+button.oculto{
+    display:none;
+}
+
+input.oculto{
+    display:none;
+}
+
+#fala > *{
+    z-index:100;
+}
+
+#fala > button {
+    padding:30px;
+    color:black !important;
+    border:none;
+    border-radius:5px;
 }

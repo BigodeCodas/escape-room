@@ -10,7 +10,16 @@ require('includes/cabecalho.php');
 <img src="http://localhost:8080/escape-room/img/Totem-Estacionamento.png" alt="Totem do estacionamento" id="totem-estacionamento">
 <div id="fala">
     <h2>Alguém ainda está no estúdio neste horário? Está atrasado chefe? Bom, você sabe quais são as instruções para poder liberar o estacionamento.</h2>
-    <button type="button" id="responder-pergunta">Continuar</button>
+    <div id="inputs">
+        <input id="nome-id" class="oculto">
+        <input type="date" id="nascimento" class="oculto">
+        <input type="date" id="contratacao" class="oculto">
+    </div>
+    <div id="buttons">
+        <button type="button" id="responder-pergunta">Continuar</button>
+        <button type="button" id="button-true" class="oculto">Sim</button>
+        <button type="button" id="button-false" class="oculto">Não</button>
+    </div>
 </div>
 <img src="http://localhost:8080/escape-room/img/cartao-de-identificacao.png" alt="cartão de identificação" id="cartao-identificacao">
 
